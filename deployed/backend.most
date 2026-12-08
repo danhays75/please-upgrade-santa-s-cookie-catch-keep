@@ -1,0 +1,205 @@
+// Version: 4.0.0
+type AccessControlState__204832294 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__708614415<Principal, UserRole__256279894>
+  };
+type Data__788600287<K, V> =
+  {var count : Nat__402453670; kvs : [var ?(K, V)]};
+type GameSettingsState__272637658 = {var value : GameSettings__21645781};
+type GameSettingsState__516179109 = {var value : GameSettings__568296311};
+type GameSettingsState__932967827 = {var value : GameSettings__142753952};
+type GameSettingsState__988573921 = {var value : GameSettings__652351128};
+type GameSettings__142753952 =
+  {
+    maxScoreEntries : Nat;
+    maxSessionsPerMinute : Nat;
+    maxSubmissionsPerMinute : Nat;
+    pointsPerSecondCap : Nat;
+    topScoresLimit : Nat
+  };
+type GameSettings__21645781 =
+  {
+    maxScoreEntries : Nat;
+    maxSessionsPerMinute : Nat;
+    maxSubmissionsPerMinute : Nat;
+    pointsPerSecondCap : Nat;
+    topScoresLimit : Nat
+  };
+type GameSettings__568296311 =
+  {
+    maxScoreEntries : Nat;
+    maxSessionsPerMinute : Nat;
+    maxSubmissionsPerMinute : Nat;
+    pointsPerSecondCap : Nat;
+    topScoresLimit : Nat
+  };
+type GameSettings__652351128 =
+  {
+    maxScoreEntries : Nat;
+    maxSessionsPerMinute : Nat;
+    maxSubmissionsPerMinute : Nat;
+    pointsPerSecondCap : Nat;
+    topScoresLimit : Nat
+  };
+type GameSettings__886031079 =
+  {
+    maxScoreEntries : Nat;
+    maxSessionsPerMinute : Nat;
+    maxSubmissionsPerMinute : Nat;
+    pointsPerSecondCap : Nat;
+    topScoresLimit : Nat
+  };
+type Internal__490304972<K, V> =
+  {children : [var ?Node__431649168<K, V>]; data : Data__788600287<K, V>};
+type Leaf__980843946<K, V> = {data : Data__788600287<K, V>};
+type Map__708614415<K, V> = Map__971250969<K, V>;
+type Map__89396485<K, V> =
+  {var root : Node__431649168<K, V>; var size : Nat__402453670};
+type Map__971250969<K, V> = Map__89396485<K, V>;
+type Nat__402453670 = Nat__920180692;
+type Nat__920180692 = Nat;
+type NewActor__141502126 =
+  {
+    accessControlState : AccessControlState__204832294;
+    gameSettings : GameSettingsState__988573921;
+    refusalState : RefusalState__888790170;
+    roundState : RoundState__554743914;
+    scoreState : ScoreState__1067040108;
+    sessionState : SessionState__203349507
+  };
+type NewActor__285136420 =
+  {
+    accessControlState : AccessControlState__204832294;
+    gameSettings : GameSettingsState__932967827;
+    roundState : RoundState__102635760;
+    scoreState : ScoreState__108376203;
+    sessionState : SessionState__628882366
+  };
+type NewActor__368071236 =
+  {
+    accessControlState : AccessControlState__204832294;
+    gameSettings : GameSettingsState__516179109;
+    scoreState : ScoreState__807689642;
+    sessionState : SessionState__753175167
+  };
+type NewActor__563741893 =
+  {
+    accessControlState : AccessControlState__204832294;
+    gameSettings : GameSettingsState__272637658;
+    scoreState : ScoreState__808045330;
+    sessionState : SessionState__99806669
+  };
+type NewActor__769816496 =
+  {accessControlState : AccessControlState__204832294};
+type Node__431649168<K, V> =
+  {#internal : Internal__490304972<K, V>; #leaf : Leaf__980843946<K, V>};
+type OldActor__313464652 =
+  {
+    accessControlState : AccessControlState__204832294;
+    gameSettings : GameSettingsState__516179109;
+    scoreState : ScoreState__807689642;
+    sessionState : SessionState__753175167
+  };
+type OldActor__325662370 =
+  {accessControlState : AccessControlState__204832294};
+type OldActor__512397517 = {};
+type OldActor__643443169 =
+  {
+    accessControlState : AccessControlState__204832294;
+    gameSettings : GameSettingsState__988573921;
+    roundState : RoundState__554743914;
+    scoreState : ScoreState__1067040108;
+    sessionState : SessionState__203349507
+  };
+type OldActor__73276738 =
+  {
+    accessControlState : AccessControlState__204832294;
+    gameSettings : GameSettingsState__932967827;
+    scoreState : ScoreState__108376203;
+    sessionState : SessionState__628882366
+  };
+type RefusalEntry__423660248 =
+  {atMs : Nat; catches : Nat; index : ?Nat; reason : Text};
+type RefusalEntry__65488791 =
+  {atMs : Nat; catches : Nat; index : ?Nat; reason : Text};
+type RefusalState__888790170 = {var entries : [RefusalEntry__65488791]};
+type RoundState__102635760 =
+  {var nextId : Nat; var rounds : [(Text, Round__85141544)]};
+type RoundState__554743914 =
+  {var nextId : Nat; var rounds : [(Text, Round__864546275)]};
+type Round__442123151 =
+  {id : Text; level : Nat; seed : Nat64; startedAt : Int; used : Bool};
+type Round__85141544 =
+  {id : Text; level : Nat; seed : Nat64; startedAt : Int; used : Bool};
+type Round__864546275 =
+  {id : Text; level : Nat; seed : Nat64; startedAt : Int; used : Bool};
+type ScoreEntry__14446314 =
+  {id : Nat; level : Nat; name : Text; score : Nat; timestamp : Int};
+type ScoreEntry__170894234 =
+  {id : Nat; level : Nat; name : Text; score : Nat; timestamp : Int};
+type ScoreEntry__357581124 =
+  {id : Nat; level : Nat; name : Text; score : Nat; timestamp : Int};
+type ScoreEntry__37405470 =
+  {id : Nat; level : Nat; name : Text; score : Nat; timestamp : Int};
+type ScoreEntry__443078200 =
+  {id : Nat; level : Nat; name : Text; score : Nat; timestamp : Int};
+type ScoreState__1067040108 =
+  {var entries : [ScoreEntry__357581124]; var nextId : Nat};
+type ScoreState__108376203 =
+  {var entries : [ScoreEntry__443078200]; var nextId : Nat};
+type ScoreState__807689642 =
+  {var entries : [ScoreEntry__170894234]; var nextId : Nat};
+type ScoreState__808045330 =
+  {var entries : [ScoreEntry__37405470]; var nextId : Nat};
+type SessionState__203349507 =
+  {
+    var issuedByCaller : [(Text, [Int])];
+    var sessions : [(Text, Session__154689473)]
+  };
+type SessionState__628882366 =
+  {
+    var issuedByCaller : [(Text, [Int])];
+    var sessions : [(Text, Session__575762883)]
+  };
+type SessionState__753175167 =
+  {
+    var issuedByCaller : [(Text, [Int])];
+    var sessions : [(Text, Session__820469692)]
+  };
+type SessionState__99806669 =
+  {
+    var issuedByCaller : [(Text, [Int])];
+    var sessions : [(Text, Session__563904732)]
+  };
+type Session__154689473 = {level : Nat; startedAt : Int; var used : Bool};
+type Session__52320439 = {level : Nat; startedAt : Int; var used : Bool};
+type Session__563904732 = {level : Nat; startedAt : Int; var used : Bool};
+type Session__575762883 = {level : Nat; startedAt : Int; var used : Bool};
+type Session__820469692 = {level : Nat; startedAt : Int; var used : Bool};
+type UserRole__256279894 = {#admin; #guest; #user};
+{
+  "00000000_000000" : OldActor__512397517 -> NewActor__769816496;
+  "00000001_000000" : (old : OldActor__325662370) -> NewActor__563741893;
+  "00000002_000000" : (old : OldActor__313464652) -> NewActor__368071236;
+  "00000003_000000" : (old : OldActor__73276738) -> NewActor__285136420;
+  "00000004_000000" : (old : OldActor__643443169) -> NewActor__141502126
+}
+actor  {
+  stable accessControlState :
+    {
+      var adminAssigned : Bool;
+      userRoles : Map__708614415<Principal, UserRole__256279894>
+    };
+  stable gameSettings : {var value : GameSettings__886031079};
+  stable refusalState : {var entries : [RefusalEntry__423660248]};
+  stable roundState :
+    {var nextId : Nat; var rounds : [(Text, Round__442123151)]};
+  stable scoreState :
+    {var entries : [ScoreEntry__14446314]; var nextId : Nat};
+  stable sessionState :
+    {
+      var issuedByCaller : [(Text, [Int])];
+      var sessions : [(Text, Session__52320439)]
+    }
+};

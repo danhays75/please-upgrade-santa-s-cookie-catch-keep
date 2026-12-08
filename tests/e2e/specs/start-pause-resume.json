@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "start-pause-resume",
+    "kind": "interactive",
+    "goal": "Start a game, pause and resume with Space and P, and see the HUD and effects running",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press Play",
+      "Press Space to pause",
+      "Press Space to resume",
+      "Press P to pause",
+      "Press P to resume"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Score"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Level"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Combo"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Paused"
+      },
+      {
+        "afterStep": 2,
+        "expectNoText": "Paused"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Score"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Paused"
+      },
+      {
+        "afterStep": 4,
+        "expectNoText": "Paused"
+      },
+      {
+        "afterStep": 4,
+        "expectText": "Level"
+      }
+    ]
+  }
+}

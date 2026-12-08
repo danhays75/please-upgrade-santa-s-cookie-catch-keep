@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "title-and-start-game",
+    "kind": "interactive",
+    "goal": "Open the game, see the Coal Monster artwork on the title screen and start playing",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press Play"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Score"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Level"
+      }
+    ]
+  }
+}

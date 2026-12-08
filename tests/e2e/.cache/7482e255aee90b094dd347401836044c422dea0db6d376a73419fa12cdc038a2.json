@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-08T05:02:16.790Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Play\"",
+        "target": {
+          "role": "button",
+          "name": "Play"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "touch-move-and-catch.e2e.ts::touch-move-and-catch",
+      "targetId": "web",
+      "instructionDigest": "fb35d5ea037a4171e3cc1aa8539c958966eaf165e59926bc5f2b55cae0f2d872",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Pressed Play; the game started, showing Score 0, Level 1, Lives 3 of 5, Music/Sound toggles and a Pause button.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "text": "Score"
+      },
+      {
+        "text": "Level"
+      },
+      {
+        "text": "Combo"
+      },
+      {
+        "text": "—"
+      },
+      {
+        "name": "Lives: 3 of 5"
+      },
+      {
+        "text": "Music: On"
+      },
+      {
+        "text": "Sound: On"
+      },
+      {
+        "role": "button",
+        "name": "Pause"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "Santa's Cookie Catch"
+      },
+      {
+        "text": "Tap or press Enter to play"
+      },
+      {
+        "text": "Drag to move, or hold a side. Arrow keys or A / D also work."
+      },
+      {
+        "text": "Best Score: 0"
+      },
+      {
+        "role": "button",
+        "name": "Play"
+      },
+      {
+        "role": "heading",
+        "name": "Top 20"
+      },
+      {
+        "text": "No scores yet — be the first!"
+      },
+      {
+        "text": "Artwork: 0 of 10 images showing — some artwork is not showing."
+      }
+    ],
+    "endWaitMs": 10642,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

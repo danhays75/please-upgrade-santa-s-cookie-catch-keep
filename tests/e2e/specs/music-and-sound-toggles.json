@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "music-and-sound-toggles",
+    "kind": "interactive",
+    "goal": "Turn music and sound off and back on",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press Play",
+      "Press Music: On",
+      "Press Sound: On"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Music: On"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Music: Off"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Sound: Off"
+      }
+    ]
+  }
+}

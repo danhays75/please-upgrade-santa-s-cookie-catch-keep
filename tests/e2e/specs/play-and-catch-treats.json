@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "play-and-catch-treats",
+    "kind": "interactive",
+    "goal": "Start a game with the larger Santa and confirm he stands on the rooftop ledge and catches falling treats, scoring points",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press Enter to play",
+      "Move Santa left and right with the arrow keys"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Score"
+      },
+      {
+        "afterStep": 1,
+        "assert": "Santa is drawn noticeably larger than before and his feet rest on the rooftop ledge while he moves"
+      }
+    ]
+  }
+}

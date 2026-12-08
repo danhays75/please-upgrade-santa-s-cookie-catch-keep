@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "pause-button-and-music",
+    "kind": "interactive",
+    "goal": "Pause and resume with the pause button while music is on",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press Play",
+      "Press the Pause button",
+      "Press Resume"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Music: On"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Paused"
+      },
+      {
+        "afterStep": 2,
+        "expectNoText": "Paused"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Score"
+      }
+    ]
+  }
+}

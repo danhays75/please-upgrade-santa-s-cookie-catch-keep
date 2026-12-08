@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "villain-throws-coal",
+    "kind": "interactive",
+    "goal": "Coal is thrown by the Coal Monster with a warning and an arc, and the game keeps running with lives, sound toggle and pause intact",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press Play",
+      "Press the Sound toggle",
+      "Press the Pause button",
+      "Press the Resume button"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Score"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Level"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Sound: Off"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Paused"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Score"
+      }
+    ]
+  }
+}

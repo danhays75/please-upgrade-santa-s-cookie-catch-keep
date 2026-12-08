@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "start-play-toggles",
+    "kind": "interactive",
+    "goal": "Start the game, see the festive HUD, pause and resume, toggle music and sound, and return to the title screen",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press Play",
+      "Press Pause",
+      "Press Resume",
+      "Press the Music toggle",
+      "Press the Sound toggle",
+      "Reload the page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Score"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Level"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Combo"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Music: On"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Sound: On"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Paused"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Score"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Music: Off"
+      },
+      {
+        "afterStep": 4,
+        "expectText": "Sound: Off"
+      },
+      {
+        "afterStep": 5,
+        "expectText": "Santa's Cookie Catch"
+      },
+      {
+        "afterStep": 5,
+        "expectText": "Tap or press Enter to play"
+      },
+      {
+        "afterStep": 5,
+        "expectText": "Best"
+      }
+    ]
+  }
+}

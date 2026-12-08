@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "signed-out-visitor",
+    "kind": "static",
+    "goal": "A signed-out visitor sees the game screen with a sign-in option",
+    "requirementIndexes": [
+      4
+    ],
+    "acceptanceCriteriaIndexes": [
+      4
+    ],
+    "steps": [
+      "Open the game page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Score"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Owner sign in"
+      }
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-05T19:16:02.315Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "pressKey",
+        "summary": "press \"p\" on the focused field",
+        "key": "p"
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "start-pause-resume.e2e.ts::start-pause-resume",
+      "targetId": "web",
+      "instructionDigest": "dc5354b22af6406b54b2adcdfe313cf7e2f49549dd2ae16612d021ecca181492",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Pressed P while the game was running; the game paused, showing a \"Paused\" heading with Resume and Restart buttons, and the Pause button changed to Resume.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "button",
+        "name": "Resume"
+      },
+      {
+        "role": "heading",
+        "name": "Paused"
+      },
+      {
+        "role": "button",
+        "name": "Restart"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "button",
+        "name": "Pause"
+      }
+    ],
+    "endWaitMs": 10648,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

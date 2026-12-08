@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "restart-from-pause",
+    "kind": "interactive",
+    "goal": "Restart the run from the pause screen",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press Play",
+      "Press Pause",
+      "Press Restart"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Score"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Paused"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Score"
+      }
+    ]
+  }
+}

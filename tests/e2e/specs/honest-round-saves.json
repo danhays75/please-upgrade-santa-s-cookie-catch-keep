@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "honest-round-saves",
+    "kind": "interactive",
+    "goal": "Play an honest round and reach the game over screen with the official score, then save it to the board and personal best",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press Play",
+      "Press Pause",
+      "Press Resume",
+      "Press Pause",
+      "Press Restart",
+      "Press Pause"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Score"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Level"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Paused"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Score"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Paused"
+      },
+      {
+        "afterStep": 4,
+        "expectText": "Score"
+      },
+      {
+        "afterStep": 5,
+        "expectText": "Score"
+      },
+      {
+        "afterStep": 5,
+        "expectText": "Level"
+      }
+    ]
+  }
+}

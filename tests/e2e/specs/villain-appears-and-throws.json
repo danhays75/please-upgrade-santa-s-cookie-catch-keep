@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "villain-appears-and-throws",
+    "kind": "interactive",
+    "goal": "The Coal Monster appears during a rooftop run and the game keeps running with the HUD updating",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press Play",
+      "Press the Pause button",
+      "Press the Resume button"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Score"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Paused"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Score"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Level"
+      }
+    ]
+  }
+}

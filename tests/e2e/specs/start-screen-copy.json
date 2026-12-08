@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "start-screen-copy",
+    "kind": "static",
+    "goal": "The start screen shows the title, the tap-or-Enter prompt, the how-to line and the best score",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Reload the page"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Santa's Cookie Catch"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Tap or press Enter to play"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Best"
+      }
+    ]
+  }
+}

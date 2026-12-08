@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "pause-and-resume-round",
+    "kind": "interactive",
+    "goal": "Confirm a started round can be paused and resumed, so the game still runs as in version 17",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press Play",
+      "Press Pause",
+      "Press Resume"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Score"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Paused"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Score"
+      }
+    ]
+  }
+}

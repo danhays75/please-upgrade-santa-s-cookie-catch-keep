@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "start-game-and-sound-toggle",
+    "kind": "interactive",
+    "goal": "Start the game and confirm the Sound toggle still switches between On and Off",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press Play",
+      "Press Sound",
+      "Press Sound"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Score"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Sound: Off"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Sound: On"
+      }
+    ]
+  }
+}

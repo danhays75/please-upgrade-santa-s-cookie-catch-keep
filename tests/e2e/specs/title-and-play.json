@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "title-and-play",
+    "kind": "interactive",
+    "goal": "The title screen shows the game and pressing Play starts a run with the HUD visible",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press Play"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Score"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Level"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Combo"
+      }
+    ]
+  }
+}

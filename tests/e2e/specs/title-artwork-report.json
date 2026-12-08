@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "title-artwork-report",
+    "kind": "static",
+    "goal": "The title screen shows the artwork report that includes the Santa naughty-list and elf auditor images",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the title screen"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Artwork"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Top 20"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Play"
+      }
+    ]
+  }
+}

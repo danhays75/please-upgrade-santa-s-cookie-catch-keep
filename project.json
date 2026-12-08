@@ -1,0 +1,18 @@
+{
+  "overview": "A festive arcade game where you catch falling cookies as Santa, with an online family high-score board and cheat protection.",
+  "features": [
+    "Catch cookies, milk and power-ups as an animated Santa",
+    "Save your score to an online family Top 20 board with just a name",
+    "Owner-only admin controls to clear the board and change game settings",
+    "Cheat protection that rejects impossible scores and tampered runs"
+  ],
+  "category": "game",
+  "tags": [
+    "game",
+    "arcade",
+    "christmas",
+    "leaderboard",
+    "canvas"
+  ],
+  "last_updated": "2026-12-05T19:44:37.230Z"
+}

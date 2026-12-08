@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "title-villain-and-play",
+    "kind": "static",
+    "goal": "The title screen shows the Coal Monster action image with the warning line and the artwork report lists both villain images",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the artwork report"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Coal Monster poses"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Coal Monster action"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Best Score"
+      }
+    ]
+  }
+}

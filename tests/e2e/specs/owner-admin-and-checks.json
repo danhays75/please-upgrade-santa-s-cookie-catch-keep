@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "owner-admin-and-checks",
+    "kind": "interactive",
+    "goal": "The owner sign-in entry point and the in-page checks are still present and the game still plays",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press Play",
+      "Press Pause",
+      "Press Resume"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Score"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Paused"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Score"
+      }
+    ]
+  }
+}

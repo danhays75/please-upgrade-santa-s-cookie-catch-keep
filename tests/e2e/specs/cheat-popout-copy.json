@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "cheat-popout-copy",
+    "kind": "static",
+    "goal": "The game still runs its backend-verified round with the cheat pop-out in place",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press Play"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Score"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Level"
+      }
+    ]
+  }
+}

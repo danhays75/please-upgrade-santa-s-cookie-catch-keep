@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "play-round-official-score",
+    "kind": "interactive",
+    "goal": "Play a round, pause and resume it, and see the backend's official score on the Game Over screen",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press Play",
+      "Press Pause",
+      "Press Resume",
+      "Press Pause",
+      "Press Restart"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Score"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Paused"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Score"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Paused"
+      },
+      {
+        "afterStep": 4,
+        "expectText": "Score"
+      }
+    ]
+  }
+}

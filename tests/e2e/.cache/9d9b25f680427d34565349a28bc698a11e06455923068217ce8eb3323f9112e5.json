@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-08T13:56:07.599Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tapAt",
+        "summary": "tap the point (260, 500)",
+        "point": {
+          "x": 260,
+          "y": 500
+        },
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        }
+      },
+      {
+        "name": "tapAt",
+        "summary": "tap the point (447, 320)",
+        "point": {
+          "x": 447,
+          "y": 320
+        },
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        }
+      },
+      {
+        "name": "tapAt",
+        "summary": "tap the point (83, 450)",
+        "point": {
+          "x": 83,
+          "y": 450
+        },
+        "viewport": {
+          "width": 1280,
+          "height": 720
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "play-and-score-round.e2e.ts::play-and-score-round",
+      "targetId": "web",
+      "instructionDigest": "17ad52acf4150b771ed03310837f852563f94809242d8fe7818cda0fd5d92033",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Caught a falling cookie in the game: Score went from 0 to 10 with a \"+10\" popup. Screen still shows Level 1, Combo —, Lives: 1 of 5, and the Pause button (not pressed, per instruction).",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "name": "Lives: 1 of 5"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "name": "Lives: 3 of 5"
+      }
+    ],
+    "endWaitMs": 14052,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

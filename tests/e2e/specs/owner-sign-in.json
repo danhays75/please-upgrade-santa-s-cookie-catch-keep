@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "owner-sign-in",
+    "kind": "interactive",
+    "goal": "The owner can sign in with Internet Identity and reach the admin controls",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press Owner sign in"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Santa's Cookie Catch"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "top-scores-board",
+    "kind": "static",
+    "goal": "The Top 20 board is reachable from the title screen and shows saved scores",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the Top 20 board"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Top 20"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Best"
+      }
+    ]
+  }
+}

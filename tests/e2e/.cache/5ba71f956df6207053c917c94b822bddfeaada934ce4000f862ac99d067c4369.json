@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-08T13:53:31.800Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Owner sign in\"",
+        "target": {
+          "role": "button",
+          "name": "Owner sign in"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "play-and-score-round.e2e.ts::play-and-score-round",
+      "targetId": "web",
+      "instructionDigest": "a052042136955ab341513095a8b5d0a0d7ddf9525c74e78c16de0a6ebed0d6f3",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Tapped \"Owner sign in\", completed Internet Identity sign-in. The app now shows an \"Admin\" button and \"Admin\" text, confirming a signed-in owner session on the home page.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "text": "Admin"
+      },
+      {
+        "role": "button",
+        "name": "Admin"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "button",
+        "name": "Owner sign in"
+      }
+    ],
+    "endWaitMs": 20463,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

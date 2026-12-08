@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "gameplay-and-board",
+    "kind": "interactive",
+    "goal": "Gameplay, treats, power-ups, the high-score board and keyboard and touch controls still work",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press Play",
+      "Press the Pause button",
+      "Press the Resume button",
+      "Press the Pause button",
+      "Press the Restart button",
+      "Press the Pause button"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Score"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Paused"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Score"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Paused"
+      },
+      {
+        "afterStep": 4,
+        "expectText": "Score"
+      },
+      {
+        "afterStep": 5,
+        "expectText": "Paused"
+      }
+    ]
+  }
+}

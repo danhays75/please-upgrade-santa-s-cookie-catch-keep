@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "sound-toggle-and-pause",
+    "kind": "interactive",
+    "goal": "Sound can be toggled and the game pauses and resumes without losing the run",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press Play",
+      "Press the Sound button",
+      "Press the Pause button",
+      "Press the Resume button"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Score"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Sound: Off"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Paused"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Score"
+      }
+    ]
+  }
+}

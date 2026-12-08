@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "sound-toggle",
+    "kind": "interactive",
+    "goal": "Turn game sound off and back on while playing",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press Play",
+      "Press Sound",
+      "Press Sound"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Score"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Sound: Off"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Sound: On"
+      }
+    ]
+  }
+}

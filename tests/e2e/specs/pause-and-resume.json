@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "pause-and-resume",
+    "kind": "interactive",
+    "goal": "Pause the running game and resume it",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press Play",
+      "Press Pause",
+      "Press Resume"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Score"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Paused"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Score"
+      }
+    ]
+  }
+}

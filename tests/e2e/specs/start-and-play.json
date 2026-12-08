@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "start-and-play",
+    "kind": "interactive",
+    "goal": "Start the game from the title screen and confirm the HUD, pause and resume still work",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press Play",
+      "Press Pause",
+      "Press Resume"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Score"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Level"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "1"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Paused"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Score"
+      }
+    ]
+  }
+}

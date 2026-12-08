@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "board-and-best-score",
+    "kind": "interactive",
+    "goal": "The Top 20 board and best score are shown on the start screen",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press Play",
+      "Press Pause",
+      "Press Restart"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Score"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Paused"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Score"
+      }
+    ]
+  }
+}

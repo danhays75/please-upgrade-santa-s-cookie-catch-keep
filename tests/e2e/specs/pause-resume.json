@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "pause-resume",
+    "kind": "interactive",
+    "goal": "Pausing and resuming still work while the artwork is drawn in the game",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press Play",
+      "Press Pause",
+      "Press Resume"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Score"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Paused"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Score"
+      }
+    ]
+  }
+}

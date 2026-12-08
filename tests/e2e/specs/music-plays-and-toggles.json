@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "music-plays-and-toggles",
+    "kind": "interactive",
+    "goal": "The uploaded track starts on the first tap, the Music button turns it off and on, and the choice survives a reload",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press Play",
+      "Press the Music button",
+      "Press the Music button",
+      "Reload the page",
+      "Press Play"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Score"
+      },
+      {
+        "afterStep": 1,
+        "expectRole": {
+          "role": "button",
+          "name": "Music: Off"
+        }
+      },
+      {
+        "afterStep": 2,
+        "expectRole": {
+          "role": "button",
+          "name": "Music: On"
+        }
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Santa's Cookie Catch"
+      },
+      {
+        "afterStep": 4,
+        "expectRole": {
+          "role": "button",
+          "name": "Music: On"
+        }
+      }
+    ]
+  }
+}

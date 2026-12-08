@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "play-and-score-round",
+    "kind": "interactive",
+    "goal": "Sign in, play a round, catch drops and see the game keep score and the board",
+    "requirementIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "acceptanceCriteriaIndexes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "steps": [
+      "Sign in",
+      "Press Play",
+      "Catch the first drop",
+      "Press Pause",
+      "Press Resume"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Score"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Level"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Score"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Paused"
+      },
+      {
+        "afterStep": 4,
+        "expectText": "Score"
+      }
+    ]
+  }
+}

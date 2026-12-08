@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "music-and-board",
+    "kind": "interactive",
+    "goal": "Toggle music and sound and open the high-score board",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Press the Play button",
+      "Press the music toggle",
+      "Press the sound toggle",
+      "Press the Pause button"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Score"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Score"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Score"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Paused"
+      }
+    ]
+  }
+}

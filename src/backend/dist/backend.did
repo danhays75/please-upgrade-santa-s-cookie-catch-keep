@@ -1,0 +1,206 @@
+type Value = 
+ variant {
+   "bool": bool;
+   float: float64;
+   "int": int;
+   "nat": nat;
+   "null";
+   "text": text;
+ };
+type UserRole = 
+ variant {
+   admin;
+   guest;
+   user;
+ };
+type SubmitRoundResult = 
+ variant {
+   ok: record {
+         best: nat;
+         entry: ScoreEntry;
+         isPersonalBest: bool;
+         rank: nat;
+       };
+   rejected: RejectReason;
+ };
+type StartRoundResult = 
+ record {
+   level: nat;
+   roundId: text;
+   seed: nat64;
+   startedAt: int;
+ };
+type ScoreEntry = 
+ record {
+   id: nat;
+   level: nat;
+   name: text;
+   score: nat;
+   timestamp: int;
+ };
+type ScoreBoardEntry = 
+ record {
+   id: nat;
+   level: nat;
+   name: text;
+   rank: nat;
+   score: nat;
+   timestamp: int;
+ };
+type SaveScoreResult = 
+ variant {
+   ok: record {
+         entry: ScoreEntry;
+         rank: nat;
+       };
+   rejected: RejectReason;
+ };
+type SantaSample = 
+ record {
+   atMs: nat;
+   x: nat;
+ };
+type RoundSubmission = 
+ record {
+   catches: vec CatchEvent;
+   coalHits: vec CoalHit;
+   name: text;
+   powerUps: vec PowerUpEvent;
+   roundId: text;
+   xSamples: vec SantaSample;
+ };
+type Result__1 = 
+ variant {
+   err: Error;
+   ok;
+ };
+type Result = 
+ record {
+   hasMore: bool;
+   rows: vec vec Cell;
+ };
+type RejectReason = 
+ variant {
+   duplicateCatch;
+   impossibleCatchHeight;
+   impossibleCatchPosition;
+   impossibleItem;
+   impossibleRate;
+   impossibleSpeed;
+   impossibleTiming;
+   invalidName;
+   missingSamples;
+   pointsPerSecondCap;
+   rateLimited;
+   roundUsed;
+   sessionUsed;
+   tooFast;
+   unknownRound;
+   unknownScheduleItem;
+   unknownSession;
+ };
+type RefusalEntry = 
+ record {
+   atMs: nat;
+   catches: nat;
+   index: opt nat;
+   reason: text;
+ };
+type PowerUpKind = 
+ variant {
+   cookieStorm;
+   globe;
+   nose;
+   present;
+   sleighDash;
+ };
+type PowerUpEvent = 
+ record {
+   atMs: nat;
+   kind: PowerUpKind;
+ };
+type GameSettings = 
+ record {
+   maxScoreEntries: nat;
+   maxSessionsPerMinute: nat;
+   maxSubmissionsPerMinute: nat;
+   pointsPerSecondCap: nat;
+   topScoresLimit: nat;
+ };
+type GameSession = 
+ record {
+   id: text;
+   level: nat;
+   startedAt: int;
+ };
+type Error = 
+ variant {
+   AmbiguousAttribute: record {
+                         field: text;
+                         sources: vec text;
+                       };
+   FrontendOriginMismatch: record {
+                             expected: vec text;
+                             got: text;
+                           };
+   FrontendOriginsNotConfigured;
+   MalformedCandid;
+   MissingField: text;
+   MixedSsoSources: record {
+                      otherKeys: vec text;
+                      ssoKeys: vec text;
+                    };
+   NoAttributes;
+   Stale: record {ageNs: nat;};
+   UnknownNonce;
+   UntrustedSsoSource: record {domain: text;};
+ };
+type CoalHit = record {atMs: nat;};
+type Cell = 
+ record {
+   name: text;
+   value: Value;
+ };
+type CatchKind = 
+ variant {
+   coal;
+   cookie;
+   elfSack;
+   goldenCookie;
+   milk;
+   sleighPresent;
+   sleighStar;
+ };
+type CatchEvent = 
+ record {
+   atMs: nat;
+   kind: CatchKind;
+   scheduleIndex: opt nat;
+ };
+type AdminResult = 
+ variant {
+   invalidSettings: text;
+   ok;
+   unauthorized;
+ };
+service : {
+  _initialize_access_control: () -> ();
+  _internet_identity_sign_in_finish: () -> (Result__1);
+  _internet_identity_sign_in_start: () -> (blob);
+  assignCallerUserRole: (user: principal, role: UserRole) -> ();
+  clearScores: () -> (AdminResult);
+  execute: (qJson: text) -> (Result) query;
+  getApiDoc: () -> (text) query;
+  getCallerUserRole: () -> (UserRole) query;
+  getGameSettings: () -> (GameSettings) query;
+  getRecentRefusals: () -> (vec RefusalEntry) query;
+  getTopScores: () -> (vec ScoreBoardEntry) query;
+  isCallerAdmin: () -> (bool) query;
+  saveScore: (sessionId: text, name: text, score: nat, level: nat) ->
+   (SaveScoreResult);
+  schema: () -> (text) query;
+  setGameSettings: (settings: GameSettings) -> (AdminResult);
+  startGameSession: (level: nat) -> (GameSession);
+  startRound: (level: nat) -> (StartRoundResult);
+  submitRound: (submission: RoundSubmission) -> (SubmitRoundResult);
+}
